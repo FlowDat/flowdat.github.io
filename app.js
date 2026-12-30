@@ -74,13 +74,27 @@
 
     var dur = 1400;
     var start = null;
+    var done = false;
+
+    // Guarantee the final value even if requestAnimationFrame is throttled
+    // or never fires (background tab, headless renderers, crawlers).
+    var safety = setTimeout(function () {
+      if (!done) el.textContent = raw;
+    }, dur + 300);
+
     function step(ts) {
+      if (done) return;
       if (start === null) start = ts;
       var p = Math.min((ts - start) / dur, 1);
       var eased = 1 - Math.pow(1 - p, 3);
       el.textContent = (target * eased).toFixed(decimals);
-      if (p < 1) requestAnimationFrame(step);
-      else el.textContent = raw;
+      if (p < 1) {
+        requestAnimationFrame(step);
+      } else {
+        done = true;
+        clearTimeout(safety);
+        el.textContent = raw;
+      }
     }
     requestAnimationFrame(step);
   }

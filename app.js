@@ -64,62 +64,6 @@
     revealEls.forEach(function (el) { revealIO.observe(el); });
   }
 
-  /* ---------- animated metric counters ---------- */
-  function animateCount(el) {
-    var raw = el.getAttribute('data-count');
-    var target = parseFloat(raw);
-    if (isNaN(target)) return;
-    var decimals = (String(raw).split('.')[1] || '').length;
-    if (reduceMotion) { el.textContent = raw; return; }
-
-    var dur = 1400;
-    var start = null;
-    var done = false;
-
-    // Guarantee the final value even if requestAnimationFrame is throttled
-    // or never fires (background tab, headless renderers, crawlers).
-    var safety = setTimeout(function () {
-      if (!done) el.textContent = raw;
-    }, dur + 300);
-
-    function step(ts) {
-      if (done) return;
-      if (start === null) start = ts;
-      var p = Math.min((ts - start) / dur, 1);
-      var eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = (target * eased).toFixed(decimals);
-      if (p < 1) {
-        requestAnimationFrame(step);
-      } else {
-        done = true;
-        clearTimeout(safety);
-        el.textContent = raw;
-      }
-    }
-    requestAnimationFrame(step);
-  }
-
-  var stats = document.querySelector('.hero__stats');
-  if (stats) {
-    var nums = Array.prototype.slice.call(stats.querySelectorAll('.stat__num'));
-    var counted = false;
-    var runCounters = function () {
-      if (counted) return;
-      counted = true;
-      nums.forEach(animateCount);
-    };
-    if ('IntersectionObserver' in window) {
-      var statsIO = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) { runCounters(); statsIO.disconnect(); }
-        });
-      }, { threshold: 0.4 });
-      statsIO.observe(stats);
-    } else {
-      runCounters();
-    }
-  }
-
   /* ---------- hero flow field ---------- */
   function initFlow() {
     var canvas = document.getElementById('flow');
@@ -239,6 +183,10 @@
 
   var state = { filter: 'All', query: '', sort: 'newest' };
 
+  function isPristine() {
+    return state.filter === 'All' && state.query.trim() === '' && state.sort === 'newest';
+  }
+
   function apply() {
     var q = state.query.trim().toLowerCase();
     var visible = [];
@@ -267,7 +215,9 @@
 
     visible.forEach(function (p) { list.appendChild(p); });
 
-    status.textContent = 'Showing ' + visible.length + ' of ' + pubs.length + ' publications';
+    status.textContent = isPristine()
+      ? 'Showing all publications'
+      : 'Showing ' + visible.length + ' publications';
     emptyMsg.hidden = visible.length !== 0;
   }
 

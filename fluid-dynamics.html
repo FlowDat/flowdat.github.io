@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fluid Dynamics — Syed Usama</title>
+  <meta name="description" content="Syed Usama works on computational fluid dynamics: DNS of grid turbulence, inertial particle dispersion, wind-energy aerodynamics and industrial CFD." />
+  <meta name="theme-color" content="#06121f" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e7490'/%3E%3Cpath d='M8 42c9-14 15 10 24-4s15 10 24-4' stroke='white' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Spectral:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="nav__inner">
+      <a class="brand" href="index.html" aria-label="Syed Usama — back to profile home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="26" height="26" focusable="false">
+            <path d="M6 42c10-15 16 11 26-4s16 11 26-4" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand__text">Syed Usama</span>
+      </a>
+
+      <nav class="nav__links" id="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#publications">Publications</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a class="btn btn--ghost-light" href="index.html#contact">
+          Get in touch
+        </a>
+        <button class="nav__toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ FIELD HERO ============ -->
+    <section class="hero hero--page">
+      <canvas id="flow" class="hero__canvas" aria-hidden="true"></canvas>
+      <div class="hero__glow" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <p class="hero__eyebrow reveal">Field of work</p>
+        <h1 class="hero__name reveal">Fluid Dynamics</h1>
+        <p class="hero__role reveal">CFD · Turbulence · Industrial applications</p>
+
+        <p class="hero__lead reveal">
+          From fundamental turbulence physics to plant-scale equipment: I simulate flows that matter for energy, processing and the environment — and I explain the basics at cfdbasics.carrd.co.
+        </p>
+
+        <ul class="hero__tags reveal" aria-label="Other fields and profile home">
+          <li><a href="quantum-dynamics.html">Quantum dynamics</a></li>
+          <li><a href="mathematics.html">Mathematics</a></li>
+          <li><a href="ai-and-hpc.html">AI &amp; HPC</a></li>
+          <li><a href="index.html">Profile home</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ FIELD WORK ============ -->
+    <section class="section" id="work">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__eyebrow">Field of work</p>
+          <h2 class="section__title">What I do here</h2>
+        </header>
+
+        <ul class="highlights reveal" aria-label="Work in this field">
+          <li>Direct numerical simulation of turbulence behind fractal, classical and sparse 3D multi-scale grids — intermittency, decay laws, mixing efficiency.</li>
+          <li>Burst-buffer-accelerated DNS on leadership-class HPC (KAUST Shaheen) for large turbulence datasets.</li>
+          <li>Turbulent diffusion of inertial particle pairs — pollen, dust, sandstorms — with kinematic simulations and POD reduced-order models.</li>
+          <li>Wind-turbine aerodynamics: flow-control devices, blade simulation, loads, noise and efficiency.</li>
+          <li>Industrial CFD for combustion systems, HVAC, rotating parts, static mixers, heat exchangers and smelting pots.</li>
+          <li>Magnetohydrodynamic buoyant flow over stretching surfaces with Cattaneo–Christov thermal relaxation.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ FIELD PUBLICATIONS ============ -->
+    <section class="section section--alt" id="publications">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__eyebrow">Publications</p>
+          <h2 class="section__title">Selected publications in fluid dynamics</h2>
+          <p class="section__sub">
+            8 of my publications in this field. The
+            <a href="index.html#publications">full list lives on my profile</a>.
+          </p>
+        </header>
+
+        <div class="pub-list">
+<article class="pub" data-type="Article" data-year="2026" data-month="1" data-title="Burst buffer accelerated direct numerical simulation of turbulence generated by 3D sparse multiscale grids">
+            <div class="pub__aside">
+              <span class="badge badge--article">Article</span>
+              <span class="pub__year">2026</span>
+            </div>
+            <div class="pub__body">
+              <h3 class="pub__title"><a href="https://www.researchgate.net/publication/400359377_Burst_buffer_accelerated_direct_numerical_simulation_of_turbulence_generated_by_3D_sparse_multiscale_grids" target="_blank" rel="noopener noreferrer">Burst buffer accelerated direct numerical simulation of turbulence generated by 3D sparse multiscale grids</a></h3>
+              <p class="pub__authors"><strong>Syed Usama</strong>, Umair Umer, Zhigang Sun, Nadeem Malik</p>
+              <p class="pub__venue">Computers &amp; Fluids · January 2026</p>
+              <div class="pub__tags"><span class="tag tag--oa">Full text</span></div>
+            </div>
+          </article>
+
+<article class="pub" data-type="Preprint" data-year="2025" data-month="1" data-title="Burst Buffers Accelerated Direct Numerical Simulation of Turbulence Generated by 3d Sparse Multiscalar Grids">
+            <div class="pub__aside">
+              <span class="badge badge--preprint">Preprint</span>
+              <span class="pub__year">2025</span>
+            </div>
+            <div class="pub__body">
+              <h3 class="pub__title"><a href="https://www.researchgate.net/publication/394808912_Burst_Buffers_Accelerated_Direct_Numerical_Simulation_of_Turbulence_Generated_by_3d_Sparse_Multiscalar_Grids" target="_blank" rel="noopener noreferrer">Burst Buffers Accelerated Direct Numerical Simulation of Turbulence Generated by 3d Sparse Multiscalar Grids</a></h3>
+              <p class="pub__authors"><strong>Syed Usama</strong>, Nadeem Malik, Umair Umer, Zhigang Sun</p>
+              <p class="pub__venue">Preprint · January 2025</p>
+            </div>
+          </article>
+
+<article class="pub" data-type="Chapter" data-year="2021" data-month="8" data-title="A Comparison of Turbulence Generated by 3DS Sparse Grids with Different Blockage Ratios and Different Co-frame Arrangements">
+            <div class="pub__aside">
+              <span class="badge badge--chapter">Chapter</span>
+              <span class="pub__year">2021</span>
+            </div>
+            <div class="pub__body">
+              <h3 class="pub__title"><a href="https://www.researchgate.net/publication/354206565_A_Comparison_of_Turbulence_Generated_by_3DS_Sparse_Grids_with_Different_Blockage_Ratios_and_Different_Co-frame_Arrangements" target="_blank" rel="noopener noreferrer">A Comparison of Turbulence Generated by 3DS Sparse Grids with Different Blockage Ratios and Different Co-frame Arrangements</a></h3>
+              <p class="pub__authors"><strong>Syed Usama</strong>, Nadeem Malik</p>
+              <p class="pub__venue">Book Chapter · August 2021</p>
+            </div>
+          </article>
+
+<article class="pub" data-type="Article" data-year="2018" data-month="10" data-title="Turbulence Behind 3D Multi-Scale Sparse Grids">
+            <div class="pub__aside">
+              <span class="badge badge--article">Article</span>
+              <span class="pub__year">2018</span>
+            </div>
+            <div class="pub__body">
+              <h3 class="pub__title"><a href="https://www.researchgate.net/publication/328471618_Turbulence_Behind_3D_Multi-Scale_Sparse_Grids" target="_blank" rel="noopener noreferrer">Turbulence Behind 3D Multi-Scale Sparse Grids</a></h3>
+              <p class="pub__authors"><strong>Syed Usama</strong>, Jackson Tellez Alvarez, Jacek Kopec, Nadeem Malik</p>
+              <p class="pub__venue">Journal of Physics: Conference Series · October 2018</p>
+              <div class="pub__tags"><span class="tag tag--oa">Full text</span></div>
+            </div>
+          </article>
+
+<article class="pub" data-type="Chapter" data-year="2018" data-month="1" data-title="Turbulent Diffusion of Inertial Particle Pairs Such as in Pollen and Sandstorms: IV AMMCS International Conference, Waterloo, Canada, August 20–25, 2017">
+            <div class="pub__aside">
+              <span class="badge badge--chapter">Chapter</span>
+              <span class="pub__year">2018</span>
+            </div>
+            <div class="pub__body">
+              <h3 class="pub__title"><a href="https://www.researchgate.net/publication/328731292_Turbulent_Diffusion_of_Inertial_Particle_Pairs_Such_as_in_Pollen_and_Sandstorms_IV_AMMCS_International_Conference_Waterloo_Canada_August_20-25_2017" target="_blank" rel="noopener noreferrer">Turbulent Diffusion of Inertial Particle Pairs Such as in Pollen and Sandstorms: IV AMMCS International Conference, Waterloo, Canada, August 20–25, 2017</a></h3>
+              <p class="pub__authors"><strong>Syed Usama</strong>, Nadeem Malik</p>
+              <p class="pub__venue">Book Chapter · January 2018</p>
+              <div class="pub__tags"><span class="tag tag--oa">Full text</span></div>
+            </div>
+          </article>
+
+<article class="pub" data-type="Conference Paper" data-year="2018" data-month="1" data-title="Fractal Intermittent Wakes in a Wind Tunnel">
+            <div class="pub__aside">
+              <span class="badge badge--conf">Conference Paper</span>
+              <span class="pub__year">2018</span>
+            </div>
+            <div class="pub__body">
+              <h3 class="pub__title"><a href="https://www.researchgate.net/publication/323669246_Fractal_Intermittent_Wakes_in_a_Wind_Tunnel" target="_blank" rel="noopener noreferrer">Fractal Intermittent Wakes in a Wind Tunnel</a></h3>
+              <p class="pub__authors">Jose Manuel Redondo, Jackson Tellez Alvarez, J. Kopec, …, <strong>Syed Usama</strong></p>
+              <p class="pub__venue">Topical Problems of Fluid Mechanics 2018 · January 2018</p>
+              <div class="pub__tags"><span class="tag tag--oa">Full text</span></div>
+            </div>
+          </article>
+
+<article class="pub" data-type="Conference Paper" data-year="2017" data-month="10" data-title="Turbulence Generated by 3D Sparse Multi-Scale Grids with Low Blockage Ratio">
+            <div class="pub__aside">
+              <span class="badge badge--conf">Conference Paper</span>
+              <span class="pub__year">2017</span>
+            </div>
+            <div class="pub__body">
+              <h3 class="pub__title"><a href="https://www.researchgate.net/publication/320467276_Turbulence_Generated_by_3D_Sparse_Multi-Scale_Grids_with_Low_Blockage_Ratio" target="_blank" rel="noopener noreferrer">Turbulence Generated by 3D Sparse Multi-Scale Grids with Low Blockage Ratio</a></h3>
+              <p class="pub__authors">Nadeem Malik, <strong>Syed Usama</strong>, Jackson Tellez Alvarez, …, Jose Manuel Redondo</p>
+              <p class="pub__venue">AMMCS-2017 International Conference · October 2017</p>
+              <div class="pub__tags"><span class="tag tag--oa">Full text</span></div>
+            </div>
+          </article>
+
+<article class="pub" data-type="Conference Paper" data-year="2016" data-month="1" data-title="Particle pair diffusion of inertial particles such as dust in the atmosphere">
+            <div class="pub__aside">
+              <span class="badge badge--conf">Conference Paper</span>
+              <span class="pub__year">2016</span>
+            </div>
+            <div class="pub__body">
+              <h3 class="pub__title"><a href="https://www.researchgate.net/publication/303784307_Particle_pair_diffusion_of_inertial_particles_such_as_dust_in_the_atmosphere" target="_blank" rel="noopener noreferrer">Particle pair diffusion of inertial particles such as dust in the atmosphere</a></h3>
+              <p class="pub__authors">Nadeem Malik, Tereda Yoseph, <strong>Syed Usama</strong></p>
+              <p class="pub__venue">European Geosciences Union, General Assembly · January 2016</p>
+              <div class="pub__tags"><span class="tag tag--oa">Full text</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GO DEEPER ============ -->
+    <section class="section" id="deeper">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__eyebrow">Go deeper</p>
+          <h2 class="section__title">More on this field</h2>
+          <p class="section__sub">
+            I also write plain-language explainers on this and the other fields I work in —
+            <a href="quantum-dynamics.html">Quantum dynamics</a> · <a href="mathematics.html">Mathematics</a> · <a href="ai-and-hpc.html">AI &amp; HPC</a>.
+          </p>
+        </header>
+
+        <div class="contact-grid">
+          <a class="contact-card reveal" href="https://cfdbasics.carrd.co/" target="_blank" rel="noopener noreferrer">
+            <span class="contact-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19V5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1Z"/><path d="M8 8h8M8 12h8M8 16h5"/>
+              </svg>
+            </span>
+            <span class="contact-card__body">
+              <span class="contact-card__label">Fluid Dynamics basics</span>
+              <span class="contact-card__value">cfdbasics.carrd.co — my plain-language CFD explainers</span>
+            </span>
+            <span class="contact-card__arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="contact-card reveal" href="index.html">
+            <span class="contact-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="3.4"/><path d="M5 20c1.2-3.6 3.8-5.4 7-5.4s5.8 1.8 7 5.4"/>
+              </svg>
+            </span>
+            <span class="contact-card__body">
+              <span class="contact-card__label">Profile home</span>
+              <span class="contact-card__value">Everything on one page — experience, research, all publications</span>
+            </span>
+            <span class="contact-card__arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__links" aria-label="Elsewhere">
+        <a href="index.html">Profile home</a>
+        <a href="mailto:usama784@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/syedusama8386/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.researchgate.net/profile/Syed-Usama" target="_blank" rel="noopener noreferrer">ResearchGate</a>
+      </div>
+      <p class="footer__note">
+        Explainers I write:
+        <a href="https://cfdbasics.carrd.co/" target="_blank" rel="noopener noreferrer">Fluid Dynamics</a> ·
+        <a href="https://qmdbasics.carrd.co/" target="_blank" rel="noopener noreferrer">Quantum Dynamics</a> ·
+        <a href="https://madmath.carrd.co/" target="_blank" rel="noopener noreferrer">Mathematics</a>
+      </p>
+      <p>© 2026 Syed Usama · Dalian, China</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

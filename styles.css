@@ -367,6 +367,13 @@ button { font: inherit; color: inherit; }
   transition: border-color 0.2s ease, background 0.2s ease;
 }
 .hero__tags li:hover { border-color: rgba(34, 211, 238, 0.6); background: rgba(34, 211, 238, 0.1); }
+.hero__tags li a { color: inherit; text-decoration: none; }
+
+/* compact hero variant used by the per-field pages */
+.hero--page {
+  min-height: 0;
+  padding: calc(var(--nav-h) + 72px) 0 64px;
+}
 
 .hero__cta {
   display: flex;
@@ -517,6 +524,17 @@ button { font: inherit; color: inherit; }
   margin-bottom: 16px;
 }
 .theme__icon svg { width: 24px; height: 24px; }
+.theme__kicker {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-ink);
+  text-decoration: none;
+  margin-bottom: 12px;
+}
+.theme__kicker:hover { text-decoration: underline; text-underline-offset: 3px; }
 .theme h3 { font-size: 1.22rem; margin-bottom: 8px; letter-spacing: -0.01em; }
 .theme p { color: var(--muted); font-size: 0.96rem; line-height: 1.65; }
 
@@ -596,36 +614,6 @@ button { font: inherit; color: inherit; }
   background: var(--accent);
   opacity: 0.75;
 }
-
-.edu__heading {
-  font-size: 1.5rem;
-  letter-spacing: -0.01em;
-  margin: 44px 0 18px;
-}
-.edu {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-}
-.edu__card {
-  background: var(--bg);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-lg);
-  padding: 20px 22px;
-  box-shadow: var(--shadow-sm);
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-}
-.edu__years {
-  font-size: 0.76rem;
-  font-weight: 700;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: var(--accent-ink);
-}
-.edu__card h4 { font-size: 1.08rem; }
-.edu__card p { color: var(--muted); font-size: 0.9rem; line-height: 1.5; }
 
 /* ---------- publications ---------- */
 .pub-controls {
@@ -919,7 +907,6 @@ a.contact-card:hover {
   .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .highlights { grid-template-columns: 1fr; }
   .themes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .edu { grid-template-columns: 1fr; }
   .contact-grid { grid-template-columns: 1fr; }
 }
 
@@ -997,6 +984,6 @@ a.contact-card:hover {
   .hero__lead, .highlights li, .hero__tags li { color: var(--ink-2); }
   .hero__tags li { border-color: var(--line-strong); }
   body { background: #fff; }
-  .pub, .xp__card, .edu__card, .fact, .theme, .contact-card { break-inside: avoid; box-shadow: none; }
+  .pub, .xp__card, .fact, .theme, .contact-card { break-inside: avoid; box-shadow: none; }
   .section { padding: 30px 0; }
 }

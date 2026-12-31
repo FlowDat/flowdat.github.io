@@ -179,7 +179,9 @@
   var list = document.getElementById('pub-list');
   var resetBtn = document.getElementById('pub-reset');
 
-  if (!pubs.length) return;
+  // Publication filter UI is only present on the profile page; field pages
+  // list publications statically, so nothing below is needed there.
+  if (!pubs.length || !status || !emptyMsg || !list) return;
 
   var state = { filter: 'All', query: '', sort: 'newest' };
 
